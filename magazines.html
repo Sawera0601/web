@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magazine</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">
+        <span class="brand-gold">B</span>eyond <span class="brand-gold">T</span>he <span
+          class="brand-gold">C</span>urtain
+        <small>Royal Theatre &amp; Performing Arts</small>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+        <span class="nav-toggler-text"></span>
+      </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="showsMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shows</a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="showsMenu">
+              <li><a class="dropdown-item" href="./shows.html">All Shows</a></li>
+              <li><a class="dropdown-item" href="./events.html">Upcoming Events</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="discoverMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Discover</a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="discoverMenu">
+              <li><a class="dropdown-item" href="./auditoriums.html">Auditoriums</a></li>
+              <li><a class="dropdown-item" href="./gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="./awards.html">Awards</a></li>
+              <li><a class="dropdown-item" href="./magazines.html">Magazines</a></li>
+              <li><a class="dropdown-item" href="./fAQ.html">FAQ</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./Reviews.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-book-btn" href="./shows.html">Book Tickets</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ============ MAGAZINES ============ -->
+  <section class="section-pad bg-velvet-2" id="magazines">
+    <div class="container">
+      <div class="text-center mx-auto" style="max-width:680px;">
+        <span class="eyebrow justify-content-center">Behind The Scenes</span>
+        <h2 class="section-title">Theatre <span class="accent">Magazines</span></h2>
+        <p class="section-sub mx-auto">Our quarterly publication covering productions, interviews and backstage stories.
+        </p>
+      </div>
+
+      <div class="row g-4 mt-5">
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/timemag.jpg"
+                alt="Magazine Issue 24"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Times</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Time_(magazine)" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/api/rest_v1/page/pdf/Time_(magazine)" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/GROUPMAG.jpg"
+                alt="Magazine Issue 23"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Theatre Communications Group</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/American_Theatre_(magazine)?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Theatre_Communications_Group&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/onlinemag.jpg"
+                alt="Magazine Issue 22"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Online magazine</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Online_magazine?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Online_magazine&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/fashionmag.jpg"
+                alt="Magazine Issue 21"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Fashion journalism</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Fashion_magazine?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Fashion_journalism&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-5">
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/dramamag.jpg"
+                alt="Magazine Issue 24"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">The Drama Review</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/TDR:_The_Drama_Review?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=TDR_%28journal%29&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/SOUNDMAG.jpg"
+                alt="Magazine Issue 21"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Sight and Sound</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Sight_and_Sound?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Sight_and_Sound&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/EMPIREMAG.jpg"
+                alt="Magazine Issue 21"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Empire </h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Empire_(magazine)?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Empire_%28magazine%29&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="mag-card reveal">
+            <div class="mag-img"><img src="./website pics/VARIETYMAG.jpg"
+                alt="Magazine Issue 21"></div>
+            <div class="mag-body">
+              <h6 class="mt-2">Variety</h6>
+              <div class="mag-actions">
+                <a href="https://en.wikipedia.org/wiki/Variety_(magazine)?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline-curtain">Read More</a>
+                <a href="https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Variety_%28magazine%29&action=show-download-screen" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-gold">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand"><span class="brand-gold">Beyond</span> The Curtain</div>
+          <p class="footer-about">A royal stage for Urdu, Hindi and English theatre — celebrating live performance since
+            1994.</p>
+          <div class="d-flex gap-3 mt-3">
+            <!-- Facebook Link -->
+            <a href="https://www.facebook.com/aapka_page" target="_blank" class="social-circle">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <!-- Instagram Link -->
+            <a href="https://www.instagram.com/aapka_profile" target="_blank" class="social-circle">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <!-- X (Twitter) Link -->
+            <a href="https://x.com/aapka_handle" target="_blank" class="social-circle">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+            <!-- YouTube Link -->
+            <a href="http://www.youtube.com/@BeyondtheCurtains-l5t" target="_blank" class="social-circle">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-heading">Explore</h6>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./shows.html">Shows</a></li>
+            <li><a href="./events.html">Upcoming Events</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-heading">Discover</h6>
+          <ul class="footer-links">
+            <li><a href="./auditoriums.html">Auditoriums</a></li>
+            <li><a href="./gallery.html">Artist Gallery</a></li>
+            <li><a href="./awards.html">Awards</a></li>
+            <li><a href="./magazines.html">Magazines</a></li>
+            <li><a href="./fAQ.html">FAQ</a></li>
+
+
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-heading">Newsletter</h6>
+          <p class="footer-about">Subscribe for show announcements and exclusive previews.</p>
+          <form class="d-flex" id="newsletterForm">
+            <input type="email" class="newsletter-input flex-grow-1" placeholder="Your email address" required>
+            <button class="newsletter-btn" type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="yearNow"></span> Beyond The Curtain Theatre. All Rights Reserved. Crafted with for the love of live theatre. | <a href="./Contact.html">Contact
+          Us</a>
+
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop"><i class="fa-solid fa-chevron-up"></i></button>
+
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
+

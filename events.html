@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">
+        <span class="brand-gold">B</span>eyond <span class="brand-gold">T</span>he <span
+          class="brand-gold">C</span>urtain
+        <small>Royal Theatre &amp; Performing Arts</small>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+        <span class="nav-toggler-text"></span>
+      </button>
+                  <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="showsMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shows</a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="showsMenu">
+              <li><a class="dropdown-item" href="./shows.html">All Shows</a></li>
+              <li><a class="dropdown-item" href="./events.html">Upcoming Events</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="discoverMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Discover</a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="discoverMenu">
+              <li><a class="dropdown-item" href="./auditoriums.html">Auditoriums</a></li>
+              <li><a class="dropdown-item" href="./gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="./awards.html">Awards</a></li>
+              <li><a class="dropdown-item" href="./magazines.html">Magazines</a></li>
+              <li><a class="dropdown-item" href="./fAQ.html">FAQ</a></li>
+
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./Reviews.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="./Contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-book-btn" href="./shows.html">Book Tickets</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  
+    <!-- ============ UPCOMING EVENTS ============ -->
+  <section class="section-pad bg-velvet-2" id="events">
+    <div class="container">
+      <div class="text-center mx-auto" style="max-width:680px;">
+        <span class="eyebrow justify-content-center">Don't Miss Out</span>
+        <h2 class="section-title">Upcoming <span class="accent">Events</span></h2>
+        <p class="section-sub mx-auto">Mark your calendar — these productions and festivals are approaching fast.</p>
+      </div>
+
+      <div class="row g-5 mt-5 align-items-start">
+        <div class="col-lg-6">
+          <div class="event-feature reveal">
+            <span class="eyebrow">Grand Premiere</span>
+            <h3 class="section-title" style="font-size:1.9rem;">Taj Mahal Ke Ansoo</h3>
+            <p class="section-sub" style="max-width:none;">An epic Urdu period drama returns to the Royal Hall stage
+              with a fully restored set and live orchestra — our most ambitious production this decade.</p>
+            <div class="countdown" id="countdownTimer" data-target="2026-08-15T19:00:00">
+              <div class="cd-box">
+                <div class="cd-num" id="cd-days">00</div>
+                <div class="cd-lbl">Days</div>
+              </div>
+              <div class="cd-box">
+                <div class="cd-num" id="cd-hours">00</div>
+                <div class="cd-lbl">Hours</div>
+              </div>
+              <div class="cd-box">
+                <div class="cd-num" id="cd-mins">00</div>
+                <div class="cd-lbl">Minutes</div>
+              </div>
+              <div class="cd-box">
+                <div class="cd-num" id="cd-secs">00</div>
+                <div class="cd-lbl">Seconds</div>
+              </div>
+            </div>
+            <a href="#" class="btn-gold d-inline-block mt-4" data-bs-toggle="modal" data-bs-target="#bookModal"
+              data-show="Taj Mahal Ke Ansoo">Reserve Your Seat</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="event-card reveal">
+            <div class="event-date-block">
+              <div class="dd">02</div>
+              <div class="mm">Jul</div>
+            </div>
+            <div>
+              <h6 class="mb-1">Monsoon Theatre Festival</h6>
+              <p class="section-sub mb-0" style="font-size:.85rem;">Grand Auditorium &bull; 7 days of multilingual
+                one-act plays</p>
+            </div>
+          </div>
+          <div class="event-card reveal">
+            <div class="event-date-block">
+              <div class="dd">19</div>
+              <div class="mm">Jul</div>
+            </div>
+            <div>
+              <h6 class="mb-1">Lal Kaaghaz — Hindi Drama</h6>
+              <p class="section-sub mb-0" style="font-size:.85rem;">Studio Black Box &bull; A gripping courtroom drama
+              </p>
+            </div>
+          </div>
+          <div class="event-card reveal">
+            <div class="event-date-block">
+              <div class="dd">03</div>
+              <div class="mm">Aug</div>
+            </div>
+            <div>
+              <h6 class="mb-1">Shakespeare Under Stars</h6>
+              <p class="section-sub mb-0" style="font-size:.85rem;">Open-Air Amphitheatre &bull; English classics,
+                modern staging</p>
+            </div>
+          </div>
+          <div class="event-card reveal">
+            <div class="event-date-block">
+              <div class="dd">21</div>
+              <div class="mm">Aug</div>
+            </div>
+            <div>
+              <h6 class="mb-1">Young Voices Showcase</h6>
+              <p class="section-sub mb-0" style="font-size:.85rem;">Chamber Theatre &bull; Student-written one-acts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ BOOK TICKET MODAL ============ -->
+    <div class="modal fade" id="bookModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content theatre-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fa-solid fa-ticket text-gold me-2"></i>Book Your Ticket</h5>
+                    <button type="button" class="btn-close btn-close-gold" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-3">You're booking for: <strong class="text-gold" id="modalShowName">—</strong></p>
+                    <form class="form-dark needs-validation" novalidate id="bookForm">
+                        <div class="mb-3">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label>Email Address</label>
+                            <input type="email" class="form-control" required>
+                            <div class="invalid-feedback">Please enter a valid email.</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <label>Number of Seats</label>
+                                <input type="number" min="1" max="10" value="2" class="form-control" required>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label>Show Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="form-success" id="bookSuccess"><i class="fa-solid fa-circle-check me-1"></i> your Booking has been 
+                        confirmed successfully!
+                </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-outline-curtain" data-bs-dismiss="modal">Cancel</button>
+                    <button class="btn btn-gold" id="confirmBookBtn">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand"><span class="brand-gold">Beyond</span> The Curtain</div>
+          <p class="footer-about">A royal stage for Urdu, Hindi and English theatre — celebrating live performance since
+            1994.</p>
+          <div class="d-flex gap-3 mt-3">
+            <!-- Facebook Link -->
+            <a href="https://www.facebook.com/aapka_page" target="_blank" class="social-circle">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <!-- Instagram Link -->
+            <a href="https://www.instagram.com/aapka_profile" target="_blank" class="social-circle">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <!-- X (Twitter) Link -->
+            <a href="https://x.com/aapka_handle" target="_blank" class="social-circle">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+            <!-- YouTube Link -->
+            <a href="http://www.youtube.com/@BeyondtheCurtains-l5t" target="_blank" class="social-circle">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-heading">Explore</h6>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./shows.html">Shows</a></li>
+            <li><a href="./events.html">Upcoming Events</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-heading">Discover</h6>
+          <ul class="footer-links">
+            <li><a href="./auditoriums.html">Auditoriums</a></li>
+            <li><a href="./gallery.html">Artist Gallery</a></li>
+            <li><a href="./awards.html">Awards</a></li>
+            <li><a href="./magazines.html">Magazines</a></li>
+            <li><a href="./fAQ.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-heading">Newsletter</h6>
+          <p class="footer-about">Subscribe for show announcements and exclusive previews.</p>
+          <form class="d-flex" id="newsletterForm">
+            <input type="email" class="newsletter-input flex-grow-1" placeholder="Your email address" required>
+            <button class="newsletter-btn" type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="yearNow"></span> Beyond The Curtain Theatre. All Rights Reserved. Crafted with for the love of live theatre. | <a href="./Contact.html">Contact Us</a>
+
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <!-- ============ SCRIPTS ============ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+
+
+    
+</body>
+</html>
+
+
+
